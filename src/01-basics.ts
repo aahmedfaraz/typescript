@@ -1,6 +1,6 @@
-// --------------------------------------
+// ======================================
 // 1. Primitive Types
-// --------------------------------------
+// ======================================
 
 // String
 
@@ -32,9 +32,9 @@ let isAdmin: boolean = false;
 console.log(isLoggedIn); // true
 console.log(isAdmin); // false
 
-// --------------------------------------
+// ======================================
 // 2. Type Inference and Type Annotations
-// --------------------------------------
+// ======================================
 
 // Type Annotation: explicitly define type
 
@@ -47,9 +47,9 @@ let username2 = "Faraz"; // hover to see
 
 // Professional practice: Don't unnecessarily annotate every variable. Let inference do its job.
 
-// --------------------------------------
+// ======================================
 // 3. Null and Undefined
-// --------------------------------------
+// ======================================
 
 let userName: string | undefined = undefined;
 let userAge: number | null = null;
@@ -59,9 +59,9 @@ userAge = 26;
 let height: number; // declared but not assigned any value
 // console.log(height); // Error - With strict TypeScript settings, you cannot use height before assigning it.
 
-// --------------------------------------
+// ======================================
 // 4. Arrays and Tuples
-// --------------------------------------
+// ======================================
 
 // Arrays
 
@@ -91,9 +91,9 @@ console.log(firstScore); // 80
 
 let user: [string, number] = ["Ahmed", 26];
 
-// --------------------------------------
+// ======================================
 // 5. Objects
-// --------------------------------------
+// ======================================
 
 // Inline Object types
 
@@ -128,9 +128,9 @@ const user2: {
     }
 };
 
-// --------------------------------------
+// ======================================
 // 6. Type Assertions
-// --------------------------------------
+// ======================================
 
 // Sometimes you know more about a value's type than TypeScript can determine automatically.
 
