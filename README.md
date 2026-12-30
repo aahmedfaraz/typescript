@@ -176,12 +176,12 @@ Revise each topic in its corresponding file.
 
 ### 01. Basics — `01-basics.ts`
 
-- [ ] Primitive types (`string`, `number`, `boolean`)
-- [ ] Type inference and annotations
-- [ ] `null` and `undefined`
-- [ ] Arrays and tuples
-- [ ] Objects
-- [ ] Type assertions
+- [x] Primitive types (`string`, `number`, `boolean`)
+- [x] Type inference and annotations
+- [x] `null` and `undefined`
+- [x] Arrays and tuples
+- [x] Objects
+- [x] Type assertions
 
 ### 02. Types and Interfaces — `02-types-and-interfaces.ts`
 

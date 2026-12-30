@@ -4,7 +4,9 @@
   "description": "A hands-on repository for revising TypeScript fundamentals and practicing concepts used in modern full-stack development (React, Next.js, and Node.js).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "type-check": "npx tsc --noEmit",
+    "compile-all": "npx tsc",
+    "compile-01": "npx tsx src/01-basics.ts"
   },
   "repository": {
     "type": "git",
