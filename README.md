@@ -195,12 +195,12 @@ Revise each topic in its corresponding file.
 
 ### 03. Functions — `03-functions.ts`
 
-- [ ] Function parameters and return types
-- [ ] Optional parameters
-- [ ] Default parameters
-- [ ] Rest parameters
-- [ ] Function types
-- [ ] Function overloads
+- [x] Function parameters and return types
+- [x] Optional parameters
+- [x] Default parameters
+- [x] Rest parameters
+- [x] Function types
+- [x] Function overloads
 
 ### 04. Unions and Narrowing — `04-unions-and-narrowing.ts`
 
