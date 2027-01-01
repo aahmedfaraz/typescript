@@ -185,13 +185,13 @@ Revise each topic in its corresponding file.
 
 ### 02. Types and Interfaces — `02-types-and-interfaces.ts`
 
-- [ ] Type aliases
-- [ ] Interfaces
-- [ ] Optional and readonly properties
-- [ ] Union and intersection types
-- [ ] Literal types
-- [ ] Enums
-- [ ] Type compatibility
+- [x] Type aliases
+- [x] Interfaces
+- [x] Optional and readonly properties
+- [x] Union and intersection types
+- [x] Literal types
+- [x] Enums
+- [x] Type compatibility
 
 ### 03. Functions — `03-functions.ts`
 
